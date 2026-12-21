@@ -107,8 +107,8 @@ Free to use, no adverts, and the code is open.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=9AA8FF&text_color=E6EDF3&icon_color=9AA8FF" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9AA8FF&text_color=E6EDF3&icon_color=9AA8FF" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chathuranga97lj&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=9AA8FF&text_color=E6EDF3" />
