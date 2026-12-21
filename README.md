@@ -1,98 +1,136 @@
-<!-- Header banner -->
+<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=2B44F0&height=170&section=header&text=Chathuranga%20Jayawardhana&fontColor=FFFFFF&fontSize=44&fontAlignY=42&desc=Full-stack%20developer%20%E2%80%A2%20Sri%20Lanka&descAlignY=70&descSize=18" alt="Chathuranga Jayawardhana, full-stack developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2B44F0&height=190&section=header&text=Chathuranga%20Jayawardhana&fontColor=FFFFFF&fontSize=42&fontAlignY=36&desc=Full-stack%20developer%20%E2%80%A2%20Free%20tools%20%E2%80%A2%20Sri%20Lanka&descAlignY=58&descSize=17" alt="Chathuranga Jayawardhana, full-stack developer in Sri Lanka" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://my-profile-seven-smoky.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=800&size=22&duration=2800&pause=900&color=2B44F0&center=true&vCenter=true&width=620&lines=I+build+websites+and+mobile+apps+people+actually+use.;Next.js+%E2%80%A2+Angular+%E2%80%A2+Node.js+%E2%80%A2+TypeScript;Now+learning+Go+and+Flutter." alt="I build websites and mobile apps people actually use." />
+    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=800&size=22&duration=2600&pause=1000&color=2B44F0&center=true&vCenter=true&width=640&lines=I+build+websites%2C+apps+and+free+tools.;Next.js+%E2%80%A2+Angular+%E2%80%A2+Node.js+%E2%80%A2+TypeScript+%E2%80%A2+C%23;New+in+2026%3A+PulsePing+for+Windows+and+Linux." alt="I build websites, apps and free tools." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://my-profile-seven-smoky.vercel.app/"><img src="https://img.shields.io/badge/See_my_portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="See my portfolio" /></a>
-  <a href="https://linkedin.com/in/chathuranga97"><img src="https://img.shields.io/badge/LinkedIn-2B44F0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:chathuit97@gmail.com"><img src="https://img.shields.io/badge/Email_me-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email me" /></a>
-  <a href="https://x.com/chathu97lj"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+  <a href="https://my-profile-seven-smoky.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2B44F0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://my-profile-seven-smoky.vercel.app/free-tools"><img src="https://img.shields.io/badge/Free_tools-000000?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Free tools" /></a>
+  <a href="https://linkedin.com/in/chathuranga97"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:chathuit97@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/chathu97lj"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
-
----
 
 ## Hi, I'm Chathuranga 👋
 
-I'm a full-stack developer at **Efito Solutions** (since 2023). I build fast, simple websites and mobile apps, from the screen people tap on down to the database behind it.
+I'm a full-stack developer at **Efito Solutions** (since 2023), based in Sri Lanka. By day I build websites and mobile apps for clients. In my own time I build **free tools**: small, honest apps that anyone can download, use and read the code of.
 
-I care about things that are easy to use, easy to keep running and honest about what they do.
+> [!TIP]
+> **New this year:** [PulsePing v1.4](https://chathuranga97lj.github.io/pulseping/) keeps your internet connection awake and tells you whether lag is coming from your router or your provider. Free for Windows, with a terminal command for Linux.
 
-```text
-Works at      Efito Solutions, since 2023
-Main language TypeScript
-Learning now  Go and Flutter
-Open to       New projects and collaborations
-```
+### 2026 at a glance
 
----
+| | |
+| --- | --- |
+| 🚀 **Shipped** | PulsePing (five releases, v1.0 → v1.4, now on Windows and Linux) and the Paws of Lanka adoption site |
+| 🛠️ **Building** | Pothgula, a free library system for community and temple libraries |
+| 📱 **Client work** | Mindada, TopTutors Global and Motor Stock |
+| 🌱 **Learning** | Go and Flutter |
+| 🤝 **Open to** | New projects, collaborations and ideas for free tools |
 
-## 🧰 Tools I use
+## ⚡ Featured: PulsePing
 
-**Every day**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chathuranga97lj.github.io/pulseping/">
+        <img src="https://raw.githubusercontent.com/Chathuranga97lj/pulseping/main/docs/screenshot.png" alt="PulsePing on Windows, showing live ping, jitter and a Stable verdict" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>A network keep-alive and connection monitor.</b> It sends a tiny request every few seconds so Wi-Fi, 4G/5G dongles and hotspots don't doze off, and shows how healthy your connection is in real time.</p>
+      <ul>
+        <li>Live ping, jitter, spikes and loss, with a <b>Stable / Spiky / Unstable</b> verdict before you play</li>
+        <li>Checks your router at the same time: Wi-Fi problem or provider problem?</li>
+        <li>Presets for Hutch, Dialog, SLT-Mobitel, Airtel and Valorant regions</li>
+        <li>Turns off Wi-Fi power saving in one click</li>
+        <li>Light and dark themes, in English, Sinhala or Tamil</li>
+        <li>One file under 200 KB: no installer, no tracking</li>
+      </ul>
+      <p>
+        <a href="https://chathuranga97lj.github.io/pulseping/"><img src="https://img.shields.io/badge/Website-2B44F0?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+        <a href="https://github.com/Chathuranga97lj/pulseping/releases/latest"><img src="https://img.shields.io/github/v/release/Chathuranga97lj/pulseping?style=flat-square&label=download&color=000000" alt="Latest release" /></a>
+        <a href="https://github.com/Chathuranga97lj/pulseping"><img src="https://img.shields.io/github/stars/Chathuranga97lj/pulseping?style=flat-square&color=2B44F0" alt="GitHub stars" /></a>
+      </p>
+      <sub>Built with C#, .NET and Windows Forms, with help from Pulitha Mohotti, Kaveesha Nirooshan and Umesh Tharuka.</sub>
+    </td>
+  </tr>
+</table>
 
-<a href="https://my-profile-seven-smoky.vercel.app/#skills"><img src="https://skillicons.dev/icons?i=nextjs,angular,nodejs,express,ts,js&perline=6" alt="Next.js, Angular, Node.js, Express, TypeScript, JavaScript" /></a>
+## 🎁 Free tools
 
-**Also built with**
+Free to use, no adverts, and the code is open.
 
-<img src="https://skillicons.dev/icons?i=react,nestjs,laravel,python&perline=6" alt="React, NestJS, Laravel, Python" />
+| Tool | What it does | Status |
+| --- | --- | --- |
+| **[PulsePing](https://chathuranga97lj.github.io/pulseping/)** | Keeps your connection awake and shows if lag is your router or your provider. Windows and Linux. | ![release](https://img.shields.io/github/v/release/Chathuranga97lj/pulseping?style=flat-square&label=&color=2B44F0) |
+| **[Paws of Lanka](https://paws-of-lanka.vercel.app/)** | A ready-made adoption website for animal rescues: browse puppies and kittens, adopt, foster, donate. | Live demo |
+| **[Pothgula](https://github.com/Chathuranga97lj/pothgula)** | A library system for community and temple libraries with several branches, in English and Sinhala. | Being built |
 
-**Learning now**
-
-<img src="https://skillicons.dev/icons?i=go,flutter,dart&perline=6" alt="Go, Flutter, Dart" />
-
-**Data and tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,docker,git,linux,postman&perline=8" alt="MySQL, PostgreSQL, MongoDB, Supabase, Docker, Git, Linux, Postman" />
-
----
-
-## 🛠️ Things I've built
+## 🛠️ Client work
 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[Mindada](https://mindada.lk/)** | Sri Lanka's first AI-powered matchmaking website. It learns what each person is looking for and suggests better matches. | Next.js, Node.js, TypeScript, MongoDB |
-| **[Pothgula](https://github.com/Chathuranga97lj/pothgula)** · open source | A free library system for community and temple libraries with several branches: lending, members, reports, in English and Sinhala. | React, NestJS, PostgreSQL, Docker |
 | **[TopTutors Global](https://toptutorsglobal.com/)** | An international tutoring website that connects students with tutors, with easy scheduling and live lessons. | Angular, Node.js, MySQL |
-| **[Motor Stock](https://github.com/Chathuranga97lj/motor-stock)** | A mobile app that runs a motorbike parts shop across two branches: stock, bills, money owed and deliveries. | Flutter, Dart, Supabase |
+| **Motor Stock** 🔒 | A mobile app that runs a motorbike parts shop across two branches: stock, bills, money owed and deliveries. Private. | Flutter, Dart, Supabase |
 | **Kiriguru** | A mobile app that helps farmers look after their animals and work directly with vets. | Flutter, Go, MongoDB |
 
+## 🧰 Tools I use
+
+<table>
+  <tr>
+    <td><b>Every day</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,angular,nodejs,express,ts,js" alt="Next.js, Angular, Node.js, Express, TypeScript, JavaScript" /></td>
+  </tr>
+  <tr>
+    <td><b>Also built with</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nestjs,laravel,python,cs,dotnet" alt="React, NestJS, Laravel, Python, C#, .NET" /></td>
+  </tr>
+  <tr>
+    <td><b>Learning now</b></td>
+    <td><img src="https://skillicons.dev/icons?i=go,flutter,dart" alt="Go, Flutter, Dart" /></td>
+  </tr>
+  <tr>
+    <td><b>Data and tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,docker,git,linux,postman" alt="MySQL, PostgreSQL, MongoDB, Supabase, Docker, Git, Linux, Postman" /></td>
+  </tr>
+</table>
+
+## 📈 On GitHub
+
 <p align="center">
-  <a href="https://github.com/Chathuranga97lj/pothgula"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Chathuranga97lj&repo=pothgula&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0&border_color=000000" alt="Pothgula repository" /></a>
-  <a href="https://github.com/Chathuranga97lj/motor-stock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Chathuranga97lj&repo=motor-stock&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0&border_color=000000" alt="Motor Stock repository" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=9AA8FF&text_color=E6EDF3&icon_color=9AA8FF" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Chathuranga97lj&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=9AA8FF&text_color=E6EDF3" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chathuranga97lj&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=2B44F0&text_color=000000" alt="Most used languages" />
+  </picture>
 </p>
 
----
-
-## 📈 My GitHub at a glance
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chathuranga97lj&show_icons=true&include_all_commits=true&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&icon_color=2B44F0&border_color=000000" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chathuranga97lj&layout=compact&langs_count=6&bg_color=FFFFFF&title_color=2B44F0&text_color=000000&border_color=000000" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Chathuranga97lj&hide_border=true&background=0D1117&ring=2B44F0&fire=9AA8FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=9AA8FF&sideLabels=E6EDF3&dates=8B949E" />
+    <img src="https://streak-stats.demolab.com?user=Chathuranga97lj&hide_border=true&background=FFFFFF&ring=2B44F0&fire=2B44F0&currStreakNum=000000&sideNums=000000&currStreakLabel=2B44F0&sideLabels=000000&dates=555555" alt="Contribution streak" />
+  </picture>
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Chathuranga97lj&background=FFFFFF&border=000000&ring=2B44F0&fire=2B44F0&currStreakNum=000000&sideNums=000000&currStreakLabel=2B44F0&sideLabels=000000&dates=555555" alt="Contribution streak" />
-</p>
-
----
 
 ## 🤝 Let's work together
 
-I'm happy to help with:
+- **Need a website or app?** I build full-stack web apps with Next.js, Angular and Node.js, and mobile apps with Flutter.
+- **Run a charity or community group?** Tell me what would make your work easier. I'm always looking for the next free tool to build.
+- **Want to help with a free tool?** Issues, ideas and pull requests are welcome on [PulsePing](https://github.com/Chathuranga97lj/pulseping) and [Pothgula](https://github.com/Chathuranga97lj/pothgula).
 
-- **Open-source projects**, especially tools for schools, libraries and small businesses
-- **Full-stack web apps** with Next.js, Angular or Node.js
-- **Mobile apps** with Flutter
-
-The quickest way to reach me is **[chathuit97@gmail.com](mailto:chathuit97@gmail.com)**. You can see more of my work, certificates and experience on **[my portfolio](https://my-profile-seven-smoky.vercel.app/)**.
+The quickest way to reach me is **[chathuit97@gmail.com](mailto:chathuit97@gmail.com)**. More of my work, certificates and experience are on **[my portfolio](https://my-profile-seven-smoky.vercel.app/)**.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=6&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2B44F0&height=90&section=footer" alt="" width="100%" />
 </p>
